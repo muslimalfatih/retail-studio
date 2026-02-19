@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <clipPath id="roundedOuter">
+      <rect x="0" y="0" width="1200" height="750" rx="16" ry="16"/>
+    </clipPath>
+    <filter id="cardShadow" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#00000010"/>
+    </filter>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fafafa"/>
+      <stop offset="100%" stop-color="#f4f4f5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer frame -->
+  <g clip-path="url(#roundedOuter)">
+    <!-- Background -->
+    <rect width="1200" height="750" fill="url(#heroGrad)"/>
+
+    <!-- Sidebar -->
+    <rect x="0" y="0" width="210" height="750" fill="#fafafa"/>
+    <line x1="210" y1="0" x2="210" y2="750" stroke="#e4e4e7" stroke-width="1"/>
+
+    <!-- Sidebar header -->
+    <rect x="0" y="0" width="210" height="52" fill="#fafafa"/>
+    <line x1="0" y1="52" x2="210" y2="52" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="20" y="33" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#18181b">Retail Studio</text>
+
+    <!-- Sidebar nav items -->
+    <!-- Dashboard (active) -->
+    <rect x="8" y="62" width="194" height="34" rx="6" fill="#f4f4f5"/>
+    <rect x="22" y="72" width="14" height="14" rx="3" fill="#a1a1aa"/>
+    <text x="44" y="83" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#18181b">Dashboard</text>
+
+    <!-- POS -->
+    <rect x="22" y="106" width="14" height="14" rx="3" fill="#d4d4d8"/>
+    <text x="44" y="117" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#71717a">POS</text>
+
+    <!-- Products -->
+    <rect x="22" y="136" width="14" height="14" rx="3" fill="#d4d4d8"/>
+    <text x="44" y="147" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#71717a">Products</text>
+
+    <!-- Categories -->
+    <rect x="22" y="166" width="14" height="14" rx="3" fill="#d4d4d8"/>
+    <text x="44" y="177" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#71717a">Categories</text>
+
+    <!-- Transactions -->
+    <rect x="22" y="196" width="14" height="14" rx="3" fill="#d4d4d8"/>
+    <text x="44" y="207" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#71717a">Transactions</text>
+
+    <!-- Reports -->
+    <rect x="22" y="226" width="14" height="14" rx="3" fill="#d4d4d8"/>
+    <text x="44" y="237" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#71717a">Reports</text>
+
+    <!-- Admin separator -->
+    <line x1="16" y1="262" x2="194" y2="262" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="22" y="282" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#a1a1aa" letter-spacing="0.08em">ADMIN</text>
+
+    <!-- Users -->
+    <rect x="22" y="294" width="14" height="14" rx="3" fill="#d4d4d8"/>
+    <text x="44" y="305" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#71717a">Users</text>
+
+    <!-- Header bar -->
+    <rect x="210" y="0" width="990" height="52" fill="#ffffff"/>
+    <line x1="210" y1="52" x2="1200" y2="52" stroke="#e4e4e7" stroke-width="1"/>
+
+    <!-- Header right: user info -->
+    <text x="980" y="31" font-family="system-ui, sans-serif" font-size="12" fill="#71717a" text-anchor="end">Admin User</text>
+    <rect x="990" y="19" width="48" height="22" rx="11" fill="#f4f4f5"/>
+    <text x="1014" y="34" font-family="system-ui, sans-serif" font-size="10" font-weight="500" fill="#18181b" text-anchor="middle">owner</text>
+    <line x1="1050" y1="14" x2="1050" y2="38" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="1070" y="31" font-family="system-ui, sans-serif" font-size="12" fill="#71717a">Logout</text>
+
+    <!-- Main content area -->
+    <rect x="210" y="52" width="990" height="698" fill="#fafaf9" opacity="0.5"/>
+
+    <!-- Page title -->
+    <text x="240" y="92" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#18181b">Dashboard</text>
+
+    <!-- Stats cards row 1 -->
+    <!-- Card 1: Revenue Today -->
+    <rect x="240" y="110" width="300" height="110" rx="10" fill="#ffffff" filter="url(#cardShadow)" stroke="#e4e4e7" stroke-width="0.5"/>
+    <text x="260" y="140" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#71717a">Revenue Today</text>
+    <text x="540" y="140" font-family="system-ui, sans-serif" font-size="14" fill="#a1a1aa" text-anchor="end">$</text>
+    <text x="260" y="180" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#18181b">Rp 2.450.000</text>
+
+    <!-- Card 2: Transactions Today -->
+    <rect x="556" y="110" width="300" height="110" rx="10" fill="#ffffff" filter="url(#cardShadow)" stroke="#e4e4e7" stroke-width="0.5"/>
+    <text x="576" y="140" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#71717a">Transactions Today</text>
+    <rect x="840" y="127" width="16" height="16" rx="3" fill="#f4f4f5"/>
+    <text x="576" y="180" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#18181b">18</text>
+
+    <!-- Card 3: Total Products -->
+    <rect x="872" y="110" width="300" height="110" rx="10" fill="#ffffff" filter="url(#cardShadow)" stroke="#e4e4e7" stroke-width="0.5"/>
+    <text x="892" y="140" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#71717a">Total Products</text>
+    <rect x="1156" y="127" width="16" height="16" rx="3" fill="#f4f4f5"/>
+    <text x="892" y="180" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#18181b">156</text>
+
+    <!-- Stats cards row 2 -->
+    <!-- Card 4: Total Categories -->
+    <rect x="240" y="236" width="300" height="110" rx="10" fill="#ffffff" filter="url(#cardShadow)" stroke="#e4e4e7" stroke-width="0.5"/>
+    <text x="260" y="266" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#71717a">Total Categories</text>
+    <rect x="524" y="253" width="16" height="16" rx="3" fill="#f4f4f5"/>
+    <text x="260" y="306" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#18181b">12</text>
+
+    <!-- Card 5: Low Stock Items -->
+    <rect x="556" y="236" width="300" height="110" rx="10" fill="#ffffff" filter="url(#cardShadow)" stroke="#e4e4e7" stroke-width="0.5"/>
+    <text x="576" y="266" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#71717a">Low Stock Items</text>
+    <rect x="840" y="253" width="16" height="16" rx="3" fill="#f4f4f5"/>
+    <text x="576" y="306" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#d97706">3</text>
+
+    <!-- Card 6: Best Seller Today -->
+    <rect x="872" y="236" width="300" height="110" rx="10" fill="#ffffff" filter="url(#cardShadow)" stroke="#e4e4e7" stroke-width="0.5"/>
+    <text x="892" y="266" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#71717a">Best Seller Today</text>
+    <rect x="1156" y="253" width="16" height="16" rx="3" fill="#f4f4f5"/>
+    <text x="892" y="300" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#18181b">Kopi Susu Gula Aren</text>
+    <text x="892" y="320" font-family="system-ui, sans-serif" font-size="12" fill="#71717a">24 sold</text>
+
+    <!-- Quick Actions section -->
+    <text x="240" y="394" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#18181b">Quick Actions</text>
+
+    <!-- Button: New Transaction -->
+    <rect x="240" y="408" width="150" height="36" rx="8" fill="#18181b"/>
+    <text x="315" y="430" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle">New Transaction</text>
+
+    <!-- Button: Manage Products -->
+    <rect x="402" y="408" width="148" height="36" rx="8" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="476" y="430" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#18181b" text-anchor="middle">Manage Products</text>
+
+    <!-- Button: View Reports -->
+    <rect x="562" y="408" width="126" height="36" rx="8" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="625" y="430" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#18181b" text-anchor="middle">View Reports</text>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="749" rx="16" ry="16" fill="none" stroke="#e4e4e7" stroke-width="1"/>
+</svg>
